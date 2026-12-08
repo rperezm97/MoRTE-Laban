@@ -78,3 +78,6 @@ __pycache__/
 *.pyo
 *.pyd
 *.log
+
+# Generated AMASS preprocessing datasets and script snapshots
+/data_output/amass_preprocessed/

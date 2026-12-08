@@ -417,7 +417,8 @@ if __name__ == '__main__':
 
     amass_dir = 'PATH_TO_DOWNLOADED_NPZFILES/*/*_poses.npz'
 
-    work_dir = makepath('WHERE_YOU_WANT_YOUR_FILE_TO_BE_DUMPED/%s' % (expr_code))
+    repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    work_dir = makepath(os.path.join(repo_root, 'data_output', 'amass_preprocessed', expr_code))
 
     logger = log2file(os.path.join(work_dir, '%s.log' % (expr_code)))
     logger('[%s] AMASS Data Preparation Began.'%expr_code)
